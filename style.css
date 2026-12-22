@@ -1,0 +1,21 @@
+* { box-sizing:border-box }
+body { margin:0; color:#192e42; font:15px system-ui,sans-serif; background:radial-gradient(ellipse at 48% 25%,#fafcfc,#dce5eb 80%); height:100dvh; overflow:hidden; --gap:clamp(18px,4vw,56px) }
+header, footer { position:absolute; left:var(--gap); right:var(--gap); display:flex; justify-content:space-between; align-items:center; z-index:1 }
+header { top:4vh }
+footer { bottom:4vh }
+h1,button { display:flex; align-items:center; gap:10px }
+h1 { font-size:22px; letter-spacing:-1px; margin:0 }
+svg { width:20px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linejoin:round; stroke-linecap:round }
+h1 svg { width:30px; stroke-width:3; color:#ec522d }
+button { border:1px solid #192e422e; background:#ffffff60; color:inherit; border-radius:30px; padding:12px 19px; cursor:pointer; font:600 14px system-ui }
+#vr { background:#192e42; color:white }
+button:hover { box-shadow:0 3px 12px #152e4820 }
+#status { position:absolute; right:var(--gap); top:calc(4vh + 42px); text-align:right; max-width:80%; z-index:1; font-size:13px }
+canvas { display:block; width:100%; height:100%; touch-action:none; cursor:grab }
+canvas:active { cursor:grabbing }
+canvas:focus-visible { outline:2px solid #ec522d; outline-offset:-3px }
+main:before { content:""; position:absolute; top:calc(50% + min(35vh,43vw)); left:50%; transform:translateX(-50%); width:min(55vw,54vh); height:6%; background:radial-gradient(ellipse,#23384840,transparent 69%); filter:blur(6px); pointer-events:none }
+time { font:500 clamp(24px,3vw,40px) system-ui; font-variant-numeric:tabular-nums; letter-spacing:-.04em }
+#date, footer span { font-size:14px; color:#485e70 }
+footer span { position:absolute; left:50%; transform:translateX(-50%) }
+@media(max-width:620px),(max-height:480px) { footer span {display:none} button {padding:10px 13px} }

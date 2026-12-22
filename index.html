@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Meridian · WebXR Clock</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header>
+    <h1><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13"/><path d="M16 6v10l7 4"/></svg>Meridian</h1>
+    <button id="vr" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8q0-2 2-2h16q2 0 2 2v8q0 2-2 2h-4l-3-3h-2l-3 3H4q-2 0-2-2z"/><circle cx="7" cy="12" r="1"/><circle cx="17" cy="12" r="1"/></svg>Enter VR</button>
+  </header>
+  <p id="status" role="status"></p>
+  <main><canvas aria-label="3D analog clock. Drag or use arrow keys to rotate." tabindex="0"></canvas></main>
+  <footer>
+    <div><time></time><div id="date"></div></div>
+    <span>Drag to rotate</span>
+    <button id="reset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg>Reset view</button>
+  </footer>
+  <script type="module" src="./clock.js"></script>
+</body>
+</html>
